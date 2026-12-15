@@ -11,6 +11,7 @@
   "dependencies": {
     "@syncfusion/ej2-tailwind3-theme": "*",
     "@syncfusion/ej2-vue-documenteditor": "*",
+    "@syncfusion/ej2-webmcp": "*",
     "vue": "^3.5.34"
   },
   "devDependencies": {
